@@ -36,6 +36,16 @@
 
 ---
 
+## 04. Global AI Supply Chain Chokepoints (2026 HHI Map)
+
+![Global AI Supply Chain Chokepoints 2026 HHI Architecture Poster](posters/04_ai_supply_chain_hhi_chokepoints_poster.png)
+
+- **Download:** [High-Res PNG (2800×1840)](posters/04_ai_supply_chain_hhi_chokepoints_poster.png) · [Printable Vector PDF](posters/04_ai_supply_chain_hhi_chokepoints_poster.pdf) · [Markdown Notes](cheatsheets/02-sovereign-compute-chokepoints.md)
+- **Open 16-Layer HHI Dataset & Shock Simulator (CC BY 4.0 / MIT):** [ai-chokepoints-dataset](https://github.com/digbijoylabs/ai-chokepoints-dataset) · [the-sovereign-illusion](https://digbijoylabs.github.io/the-sovereign-illusion/)
+- **Companion Book:** *The Sovereign Illusion* (Victor Brooks) — [Kindle (`B0HMS4JJ1R`)](https://www.amazon.com/dp/B0HMS4JJ1R) · [Paperback](https://www.amazon.com/dp/B0HMX59GSQ) · [Hardcover](https://www.amazon.com/dp/B0HMZRG96T)
+
+---
+
 ## Share With Your Engineering Team (Copy-Paste for Slack / Teams)
 
 ```text
